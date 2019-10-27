@@ -38,7 +38,7 @@ HTML 本身是支持 figure 和 figcaption 標籤的，但 Markdown 標準語法
 ```
 <figure>
    圖片、表格、模擬器等的 HTML
-   <figcaption><i>圖 1</i>：註解內容的 HTML</figcaption>
+   <figcaption><i>圖 1</i>. 註解內容的 HTML</figcaption>
 </figure>
 ```
 
@@ -92,7 +92,7 @@ HTML 本身是支持 figure 和 figcaption 標籤的，但 Markdown 標準語法
 
 ## `txtfmt` 屬性
 
-這是 text format 的簡寫，是寫在 `caption` 標籤的屬性，可改變註解內容的格式。此屬性的可用變數為 `captext`。預設值是 `"：{{ captext }}"`。值得注意的是，當 `figure` 環境內沒有 `caption` 區域，則這個格式內所有內容均不顯示。例如：
+這是 text format 的簡寫，是寫在 `caption` 標籤的屬性，可改變註解內容的格式。此屬性的可用變數為 `captext`。預設值是 `". {{ captext }}"`。值得注意的是，當 `figure` 環境內沒有 `caption` 區域，則這個格式內所有內容均不顯示。例如：
 
 ```
 {% figure %}
@@ -109,7 +109,7 @@ HTML 本身是支持 figure 和 figcaption 標籤的，但 Markdown 標準語法
 {% endfigure %}
 ```
 
-則會生成註解 `圖 1：`。另外，如果寫成：
+則會生成註解 `圖 1. `。另外，如果寫成：
 
 ```
 {% figure %}
@@ -133,4 +133,4 @@ HTML 本身是支持 figure 和 figcaption 標籤的，但 Markdown 標準語法
 {% endfigure %}
 ```
 
-則會生成註解內容 `：註解文字 <=> 圖 1`。
+則會生成註解內容 `. 註解文字 <=> 圖 1`。
